@@ -1,0 +1,50 @@
+{
+  "week": 1,
+  "date": "2025-09-10",
+  "status": "done",
+  "title": "Začiatok projektu",
+  "summary": "Definovaný cieľ, spracovaná Ponuka.pdf, vytvorený základ web prezentácie.",
+  "pdf": "week1.pdf",
+  "member_tasks": [
+    {
+      "name": "Bc. Anton Kolotusha",
+      "status": "done",
+      "tasks": [
+        "Zhrnutie požiadaviek",
+        "Navrhnuté moduly pre export/import"
+      ]
+    },
+    {
+      "name": "Bc. Anton Yakovenko",
+      "status": "done",
+      "tasks": [
+        "Skeleton REST návrhu",
+        "CI návrh pre build a test"
+      ]
+    },
+    {
+      "name": "Bc. Valeriia Moshchytska",
+      "status": "done",
+      "tasks": [
+        "UI kostra pre prezentáciu",
+        "Štýly (Bootstrap) pre základ"
+      ]
+    },
+    {
+      "name": "Bc. Ihor Danchuk",
+      "status": "done",
+      "tasks": [
+        "Inicializácia Flask app",
+        "Routing /progres, / (tím)"
+      ]
+    },
+    {
+      "name": "Bc. Rostyslav Mozhnevskyi",
+      "status": "done",
+      "tasks": [
+        "DB koncept",
+        "Náčrt ER diagramu"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+{% block content %}
+
+<section class="mb-3 d-flex align-items-center justify-content-between flex-wrap gap-2">
+  <h1 class="h4 mb-0">Priebežný stav projektu</h1>
+  <div class="small text-muted">Posledné aktualizácie na základe týždenných stretnutí (streda, 15:00)</div>
+</section>
+
+<div class="row g-3">
+  {% for week in weeks %}
+  <div class="col-12">
+    <div class="card progress-card {% if week.status=='current' %}progress-current{% else %}progress-done{% endif %}">
+      <div class="card-body">
+        <div class="d-flex flex-wrap align-items-start justify-content-between gap-2">
+          <div>
+            <div class="d-flex align-items-center gap-2 mb-1">
+              {% if week.status == 'current' %}
+                <span class="badge text-bg-primary"><i class="bi bi-activity"></i> Aktuálne</span>
+              {% else %}
+                <span class="badge text-bg-secondary"><i class="bi bi-check2"></i> Dokončené</span>
+              {% endif %}
+              {% if week.date %}
+                <span class="badge rounded-pill date-badge">{{ week.date }}</span>
+              {% endif %}
+            </div>
+            <h3 class="h5 mb-1">Týždeň {{ week.week }}: {{ week.title }}</h3>
+            <p class="mb-2 text-muted">{{ week.summary }}</p>
+            {% if week.pdf %}
+              <a class="btn btn-sm btn-outline-primary"
+                 href="{{ url_for('get_pdf', filename=week.pdf) }}"
+                 target="_blank" rel="noopener noreferrer">
+                <i class="bi bi-file-earmark-pdf"></i> Otvoriť PDF v novom okne
+              </a>
+            {% endif %}
+          </div>
+
+          <button class="btn btn-sm btn-outline-dark"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#week-{{ week.week }}-details"
+                  aria-expanded="false"
+                  aria-controls="week-{{ week.week }}-details">
+            <i class="bi bi-list-task"></i> Zobraziť úlohy podľa členov
+          </button>
+        </div>
+
+        {% if week.member_tasks %}
+        <div class="collapse mt-3" id="week-{{ week.week }}-details">
+          <div class="row g-3">
+            {% for entry in week.member_tasks %}
+            <div class="col-12 col-md-6 col-lg-4">
+              <div class="border rounded p-3 h-100 bg-white-subtle">
+                <div class="d-flex align-items-center justify-content-between mb-2">
+                  <div class="fw-semibold">{{ entry.name }}</div>
+                  {% if entry.status == 'in_progress' %}
+                    <span class="badge text-bg-primary">Pracuje</span>
+                  {% elif entry.status == 'done' %}
+                    <span class="badge text-bg-success">Hotovo</span>
+                  {% else %}
+                    <span class="badge text-bg-secondary">Info</span>
+                  {% endif %}
+                </div>
+                {% if entry.tasks and entry.tasks|length > 0 %}
+                  <ul class="small mb-0 ps-3">
+                    {% for t in entry.tasks %}
+                      <li>{{ t }}</li>
+                    {% endfor %}
+                  </ul>
+                {% else %}
+                  <div class="small text-muted">Bez špecifikovaných úloh.</div>
+                {% endif %}
+              </div>
+            </div>
+            {% endfor %}
+          </div>
+        </div>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+
+{% endblock %}

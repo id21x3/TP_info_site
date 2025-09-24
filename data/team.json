@@ -1,0 +1,54 @@
+{
+  "team": [
+    {
+      "name": "Bc. Anton Kolotusha",
+      "role": "Java vývojár, web a databázy",
+      "current_task": "Návrh rozhrania pre import transakcií (CSV/QR)",
+      "history": [
+        "Analýza požiadaviek aplikácie",
+        "Príprava štruktúry repo a CI stub",
+        "Popis modulov v Ponuka.pdf"
+      ]
+    },
+    {
+      "name": "Bc. Anton Yakovenko",
+      "role": "C/C++, Spring Boot, Docker, sieťová infraštruktúra",
+      "current_task": "Prototyp REST endpointov pre kategorizáciu výdavkov",
+      "history": [
+        "Návrh základného API",
+        "Príprava docker-compose skeletonu",
+        "Integrácia lint a basic tests"
+      ]
+    },
+    {
+      "name": "Bc. Valeriia Moshchytska",
+      "role": "Fullstack webdev, architektúra projektov",
+      "current_task": "UI koncept: dashboard a prehľad rozpočtu",
+      "history": [
+        "UX návrh navigácie",
+        "Základný Bootstrap štýl pre web prezentáciu",
+        "Príprava komponentov pre prototyp"
+      ]
+    },
+    {
+      "name": "Bc. Ihor Danchuk",
+      "role": "Backend C++/C#/Java, moderný web",
+      "current_task": "Skript na generovanie týždenných JSON reportov",
+      "history": [
+        "Inicializácia Flask aplikácie",
+        "Routing a šablónovanie",
+        "Datový model pre týždenné reporty"
+      ]
+    },
+    {
+      "name": "Bc. Rostyslav Mozhnevskyi",
+      "role": "Java, Spring Boot, databázy, Docker",
+      "current_task": "DB schéma pre rozpočet a transakcie (PostgreSQL)",
+      "history": [
+        "Výber persistence vrstvy",
+        "Príprava migration nástrojov",
+        "Zostavenie modelu kategórií"
+      ]
+    }
+  ]
+}

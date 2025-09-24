@@ -1,0 +1,50 @@
+{
+  "week": 2,
+  "date": "2025-09-17",
+  "status": "current",
+  "title": "Príprava dátových štruktúr a UI wireframes",
+  "summary": "Rozpracovaný dátový model, prototyp UI dashboardu, príprava reportu.",
+  "pdf": "week2.pdf",
+  "member_tasks": [
+    {
+      "name": "Bc. Anton Kolotusha",
+      "status": "in_progress",
+      "tasks": [
+        "CSV/QR import analýza",
+        "Validácia a mapovanie polí"
+      ]
+    },
+    {
+      "name": "Bc. Anton Yakovenko",
+      "status": "in_progress",
+      "tasks": [
+        "REST: /transactions, /categories",
+        "Docker príprava backend služby"
+      ]
+    },
+    {
+      "name": "Bc. Valeriia Moshchytska",
+      "status": "in_progress",
+      "tasks": [
+        "Wireframes pre dashboard",
+        "Komponent: mesačný prehľad"
+      ]
+    },
+    {
+      "name": "Bc. Ihor Danchuk",
+      "status": "in_progress",
+      "tasks": [
+        "Auto-generátor JSON reportov",
+        "Script pre validáciu dátových polí"
+      ]
+    },
+    {
+      "name": "Bc. Rostyslav Mozhnevskyi",
+      "status": "in_progress",
+      "tasks": [
+        "DDL návrh tabuliek",
+        "Migrations (baseline)"
+      ]
+    }
+  ]
+}
